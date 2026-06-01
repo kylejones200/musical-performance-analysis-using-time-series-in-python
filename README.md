@@ -11,14 +11,7 @@ In music, we don't want things to be mechanistic. Looking at anomalies in musica
 
 The technical implementation of our analysis framework begins with the extraction of fundamental musical features. Our code systematically processes audio recordings to analyze timing, pitch, dynamics, and timbre. This multi-dimensional approach allows us to capture both the technical and expressive aspects of a performance.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
